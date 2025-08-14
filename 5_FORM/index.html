@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulários</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!--1 Primeiro atributo-->
+    <!--2 Atributos do formulário -->
+    <h2>Formulários HTML</h2>
+    <form action="register.php" method="post">
+        <div>
+          <label>Nome:</label>
+          <input type="text"/>
+        </div>
+        <!--3 atributo name-->
+        <div>
+        <!--4 atributo label-->
+       <label for="age">Idade:</label>
+       <input type="text" name="age">
+
+        </div>
+        <!--6 select-->
+        <div>
+            <label for="job">selecione a sua profissão:</label>
+            <select name="job">
+                <option value="programador">Programador</option>
+                <option value="tester">tester/QA</option>
+                <option value="devOps">DevOps</option>
+            </select>
+        </div>
+
+        <!--7 atributo selected-->
+        <div>
+            <label for="contract">Voce leu os termos do contrato?</label>
+            <select name="contratc" >
+                <option value="sim">Sim</option>
+                <option value="nao">Não</option>
+            </select>
+        </div>
+          
+        <!--8 Multiplas opções-->
+        <div>
+        <label for="items">Selecione os itens desejados: </label>
+        <select name="items" multiple>
+            <option value="pera">Pera</option>
+            <option value="feijao">Feijão</option>
+            <option value="arroz">Arroz</option>
+            <option value="milho">Milho</option>
+        </select>
+
+        </div>
+
+        <!--5 Envio de form-->
+        <input type="submit" value="enviar"> 
+        
+    </form>
+    
+</body>
+</html>

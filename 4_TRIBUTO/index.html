@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Página de Tributo: Ozzy Osbourne</title>
+    <style>
+        /* Reset básico */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f5;
+            margin: 0;
+            padding: 0;
+            opacity: 0;
+            transition: opacity 1s ease-in;
+        }
+
+        body.fade-in {
+            opacity: 1;
+        }
+
+        .container {
+            max-width: 1100px;
+            background-color: #fff;
+            margin: 50px auto;
+            padding: 20px 30px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+            border-radius: 10px;
+        }
+
+        .bold {
+            font-weight: bold;
+        }
+
+        /* Header */
+        .header {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .main-title {
+            font-size: 40px;
+            color: #1a1a1a;
+            margin-bottom: 5px;
+            font-family: 'Georgia', serif;
+        }
+
+        .main-paragraph {
+            font-style: italic;
+            color: #555;
+            font-size: 18px;
+        }
+
+        /* Imagens */
+        .featured-image,
+        .img-bold {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .featured-image img,
+        .img-bold img {
+            border-radius: 10px;
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+            max-width: 100%;
+            height: auto;
+            transition: transform 0.3s ease;
+            cursor: pointer;
+        }
+
+        .featured-image img:hover,
+        .img-bold img:hover {
+            transform: scale(1.05);
+        }
+
+        /* Botões */
+        div.buttons-container {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        button {
+            background-color: #222;
+            color: #fff;
+            border: none;
+            padding: 12px 25px;
+            margin: 0 10px;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #a70000;
+        }
+
+        /* Biografia */
+        .biograph-container {
+            padding: 25px 0;
+            margin:  25px 0;
+            border-top: 1px dashed #ddd;
+            border-bottom: 1px dashed #ddd;
+        }
+
+        /* Citações */
+        .quotes-container {
+            background-color: #ddd;
+            padding: 30px;
+            margin: 25px 0;
+            font-style: italic;
+            border-radius: 8px;
+        }
+
+        .quotes-container blockquote {
+            font-weight: bold;
+            font-size: 28px;
+            margin: 0 0 10px 0;
+        }
+
+        /* Curiosidades */
+        .curiosities-container {
+            padding: 25px 0;
+            margin: 25px 0;
+            border-top: 1px dashed #ddd;
+            border-bottom: 1px dashed #ddd;
+        }
+
+        .curiosities-container ul {
+            padding-left: 20px;
+            list-style-type: disc;
+        }
+
+        .curiosities-container li {
+            height: auto;
+            margin-bottom: 10px;
+            font-size: 17px;
+        }
+
+        /* Links */
+        a {
+            color: #a70000;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* Mais informações */
+        .moreinfo-container {
+            margin-top: 25px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Cabeçalho do projeto -->
+        <div class="header">
+            <h1 class="main-title">Ozzy Osbourne</h1>
+            <p class="main-paragraph">Nascido em Marston Green</p>
+        </div>
+
+        <!-- Imagem destaque -->
+        <div class="featured-image">
+            <figure>
+                <img src="img/ozzy.jpg" alt="Ozzy" id="featuredImg" />
+                <figcaption id="featuredCaption">Ozzy se apresentando</figcaption>
+            </figure>
+        </div>
+
+        <!-- Botões de interação -->
+        <div class="buttons-container">
+            <button id="btnToggleImage">Trocar Imagem Principal</button>
+        </div>
+
+        <!-- Biografia -->
+        <div class="biograph-container">
+            <h2>Sobre os anos iniciais de sua carreira</h2>
+            <p>
+                Final dos anos 60: Vocalista do Earth, banda que logo mudaria de nome para Black Sabbath.
+                <span class="bold">1970: Lançamento do primeiro álbum Black Sabbath</span> – nascimento do heavy metal.
+                Com Black Sabbath (1970–1978): Ozzy foi a voz dos clássicos como Paranoid, War Pigs e Iron Man.
+                1979: Foi demitido da banda por abuso de drogas e conflitos internos.
+            </p>
+
+            <p>
+                Depois da saída do Black Sabbath:<br />
+                1980: Lançou Blizzard of Ozz, com hits como Crazy Train – início da carreira solo.<br />
+                Anos 80: Ficou gigante como artista solo. Parcerias com Randy Rhoads, depois Zakk Wylde.<br />
+                Polêmicas: Shows marcados por bizarrices (mordeu um morcego), abusos e exageros.<br />
+                Reality show (2000s): The Osbournes na MTV – virou ícone pop.<br />
+                Voltas com o Sabbath: Shows e álbum 13 (2013), última turnê em 2017.
+            </p>
+
+            <!-- Citações -->
+            <div class="quotes-container">
+                <blockquote>
+                    "Não sou um modelo a ser seguido... sou um sobrevivente do rock and roll."
+                </blockquote>
+                <p>Ozzy Osbourne</p>
+            </div>
+
+            <!-- Curiosidades -->
+            <div class="curiosities-container">
+                <h2>Curiosidades</h2>
+                <ul>
+                    <li>Morcego: Ele realmente mordeu a cabeça de um morcego no palco em 1982 (achou que era de borracha).</li>
+                    <li>Problemas na fala: Sofre de tremores e dificuldades de fala por anos de abuso de drogas e álcool (e também por Parkinson, diagnosticado depois).</li>
+                    <li>Banido dos EUA: Foi preso e deportado dos EUA em 1982 por destruição de propriedade.</li>
+                </ul>
+            </div>
+
+            <!-- Outra Citação -->
+            <div class="quotes-container">
+                <blockquote>
+                    "Maybe it's not too late <br />
+                    To learn how to love and forget how to hate."
+                </blockquote>
+                <p>"Crazy Train" (1980)</p>
+            </div>
+
+            <!-- Segunda imagem -->
+            <div class="img-bold">
+                <figure>
+                    <img src="img/ozzy_2.jpg" alt="Ozzy em um show" />
+                    <figcaption>Ozzy se apresentando</figcaption>
+                </figure>
+            </div>
+
+            <!-- Mais informações -->
+            <div class="moreinfo-container">
+                <h2>Mais informações:</h2>
+                <p>
+                    Você pode conhecer mais sobre a banda
+                    <a href="https://pt.wikipedia.org/wiki/Ozzy_Osbourne" target="_blank" rel="noopener noreferrer">Clicando aqui!!</a>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        window.onload = function() {
+            document.body.classList.add('fade-in');
+        };
+
+        const btnToggleImage = document.getElementById('btnToggleImage');
+        const featuredImg = document.getElementById('featuredImg');
+        const featuredCaption = document.getElementById('featuredCaption');
+
+        const img1 = "img/ozzy.jpg";
+        const img2 = "img/ozzy_2.jpg";
+
+        btnToggleImage.addEventListener('click', () => {
+            if (featuredImg.src.includes("ozzy.jpg")) {
+                featuredImg.src = img2;
+                featuredCaption.textContent = "Ozzy em outro show";
+            } else {
+                featuredImg.src = img1;
+                featuredCaption.textContent = "Ozzy se apresentando";
+            }
+        });
+    </script>
+</body>
+</html>
