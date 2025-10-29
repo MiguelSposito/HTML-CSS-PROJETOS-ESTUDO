@@ -17,7 +17,7 @@ function toggleCuriosities() {
 function toggleFeaturedImage() {
   const img = document.querySelector(".featured-image img");
   const captions = document.querySelector(".featured-image figcaption");
-
+  
   // Imagens diferentes para alternar
   const img1 = "img/ozzy.jpg";
   const img2 = "img/ozzy_2.jpg";

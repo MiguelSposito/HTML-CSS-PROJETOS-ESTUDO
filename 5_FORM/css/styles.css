@@ -13,3 +13,10 @@ div label {
 }
 
 
+.radio label,
+.radio input,
+.radio span {
+
+      display: inline-block;
+
+}
